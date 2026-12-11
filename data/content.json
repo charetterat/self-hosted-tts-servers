@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-12-12",
   "meta": {
     "title": "Self-Hosted TTS Servers",
     "tagline": "OpenAI-compatible text-to-speech you run on your own hardware",
@@ -249,6 +249,33 @@
           "tags": [
             "Audiobook",
             "Captions"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Related Benchmarks & Cost Guides",
+      "icon": "🧭",
+      "description": "Companion engineering benchmarks comparing hosted AI voice/workspace platforms and AI search indexing stacks against self-hosted deployments.",
+      "items": [
+        {
+          "name": "ai-agent-automation-pricing-guide",
+          "url": "https://github.com/charetterat/ai-agent-automation-pricing-guide",
+          "what": "2026 cost comparison of hosted multi-model workspaces and AI voice studios versus separate subscriptions and self-hosted TTS/agent stacks.",
+          "tags": [
+            "pricing",
+            "voice-studio",
+            "multi-model"
+          ]
+        },
+        {
+          "name": "ai-search-visibility-seo-stack",
+          "url": "https://github.com/charetterat/ai-search-visibility-seo-stack",
+          "what": "Architecture and cost breakdown for tracking brand citations across ChatGPT, Perplexity, and Google AI Overviews vs open-source RAG crawlers.",
+          "tags": [
+            "ai-search",
+            "geo",
+            "rag"
           ]
         }
       ]
