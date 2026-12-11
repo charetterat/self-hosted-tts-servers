@@ -1,4 +1,4 @@
-# Self-Hosted TTS Servers (updated 2026-11-05)
+# Self-Hosted TTS Servers (updated 2026-12-12)
 
 > OpenAI-compatible text-to-speech you run on your own hardware
 
@@ -13,6 +13,7 @@ A curated index of text-to-speech you can host yourself: HTTP servers that expos
 - [⚙️ Inference engines](#inference-engines)
 - [🖥️ Browser and desktop front ends](#browser-and-desktop-front-ends)
 - [📚 Long-form generation](#long-form-generation)
+- [🧭 Related Benchmarks & Cost Guides](#related-benchmarks--cost-guides)
 
 ## 🔌 OpenAI-compatible servers
 
@@ -66,13 +67,22 @@ Tooling that turns documents into hours of audio, where the hard part is chunkin
 | [audiblez](https://github.com/santinic/audiblez) | Generates audiobooks from e-books, handling chapter detection and long-run synthesis locally. | `Audiobook`, `EPUB` |
 | [abogen](https://github.com/denizsafak/abogen) | Converts EPUBs, PDFs and plain text into audiobooks with synchronised captions and chapter-level progress tracking. | `Audiobook`, `Captions` |
 
+## 🧭 Related Benchmarks & Cost Guides
+
+Companion engineering benchmarks comparing hosted AI voice/workspace platforms and AI search indexing stacks against self-hosted deployments.
+
+| Project | What it is | Tags |
+|---|---|---|
+| [ai-agent-automation-pricing-guide](https://github.com/charetterat/ai-agent-automation-pricing-guide) | 2026 cost comparison of hosted multi-model workspaces and AI voice studios versus separate subscriptions and self-hosted TTS/agent stacks. | `pricing`, `voice-studio`, `multi-model` |
+| [ai-search-visibility-seo-stack](https://github.com/charetterat/ai-search-visibility-seo-stack) | Architecture and cost breakdown for tracking brand citations across ChatGPT, Perplexity, and Google AI Overviews vs open-source RAG crawlers. | `ai-search`, `geo`, `rag` |
+
 ---
 
 ## About this list
 
-- **24** entries across **4** sections.
+- **26** entries across **5** sections.
 - Compiled from public sources; every linked project carries its own license.
-- Last updated: **2026-11-05**.
+- Last updated: **2026-12-12**.
 - Data lives in `data/content.json` — this README is generated, do not edit by hand.
 
 ## License
